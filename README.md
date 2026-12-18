@@ -33,6 +33,73 @@ Ce qui a été ajouté autour, d'après la maquette :
 - Carte avec une couleur de marqueur par catégorie, une légende qui sert de filtre et une fiche pour le lieu sélectionné.
 - Interface adaptée aux téléphones.
 
+## Captures d'écran
+
+Les captures ci-dessous ont été prises sur le site lancé en local avec les données d'exemple de `python init_db.py`. Les fichiers sont dans [`docs/captures/`](docs/captures/).
+
+### Page d'accueil
+
+Les adresses les mieux notées, la recherche et l'accès direct aux catégories.
+
+![Page d'accueil](docs/captures/01-accueil.jpg)
+
+### Consultation des adresses (visiteur)
+
+La liste est visible sans compte, avec la note moyenne et le nombre d'avis de chaque lieu. On peut chercher par mots-clés, filtrer par catégorie et trier par note moyenne.
+
+![Liste des adresses triée par note moyenne](docs/captures/02-explorer.jpg)
+
+![Adresses filtrées sur la catégorie « Restaurants »](docs/captures/03-explorer-filtre.jpg)
+
+### Fiche d'un lieu
+
+Un visiteur voit la description, la note moyenne et la position du lieu. Les commentaires restent cachés tant qu'il n'est pas connecté.
+
+![Fiche d'un lieu vue par un visiteur, commentaires masqués](docs/captures/04-lieu-visiteur.jpg)
+
+Une fois connecté, on lit les commentaires. Ici `alice` regarde un lieu qu'elle a partagé : les boutons « Modifier » et « Supprimer » n'apparaissent que pour la propriétaire.
+
+![Fiche d'un lieu vue par sa propriétaire, avec les commentaires](docs/captures/08-lieu-connecte.jpg)
+
+### Laisser un avis
+
+Note de 1 à 5 et commentaire, un seul avis par utilisateur et par lieu.
+
+![Fenêtre « Laisser un avis »](docs/captures/09-laisser-un-avis.jpg)
+
+### Carte
+
+Un marqueur par lieu, coloré selon la catégorie. La légende sert aussi de filtre.
+
+![Carte des adresses avec la légende des catégories](docs/captures/05-carte.jpg)
+
+### Inscription et connexion
+
+| Créer un compte | Se connecter |
+|---|---|
+| ![Page d'inscription](docs/captures/06-inscription.jpg) | ![Page de connexion](docs/captures/07-connexion.jpg) |
+
+### Gérer ses adresses
+
+La page « Mes adresses » regroupe les lieux de l'utilisateur connecté.
+
+![Page « Mes adresses »](docs/captures/10-mes-adresses.jpg)
+
+| Ajouter une adresse | Modifier une adresse |
+|---|---|
+| ![Formulaire d'ajout d'une adresse](docs/captures/11-ajouter-adresse.jpg) | ![Formulaire de modification d'une adresse](docs/captures/12-modifier-adresse.jpg) |
+
+La suppression demande une confirmation. Les avis du lieu sont supprimés avec lui.
+
+![Confirmation de suppression d'une adresse](docs/captures/13-supprimer-adresse.jpg)
+
+### Sur téléphone
+
+<p>
+  <img src="docs/captures/14-mobile-accueil.jpg" alt="Page d'accueil sur téléphone" width="280">
+  <img src="docs/captures/15-mobile-carte.jpg" alt="Carte sur téléphone" width="280">
+</p>
+
 ## Lancer le projet
 
 ### Prérequis
@@ -120,6 +187,7 @@ Partage-de-bonnes-adresses/
 ├── requirements.txt      dépendances Python
 ├── example.env           modèle du fichier .env
 ├── init_db.py            crée la base et la remplit avec les données d'exemple
+├── docs/captures/        captures d'écran du README
 └── flask_app/
     ├── __init__.py       application Flask : configuration, formulaires, routes
     ├── model.py          accès à la base de données (requêtes SQL)
